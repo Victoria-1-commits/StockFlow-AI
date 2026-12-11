@@ -1,0 +1,17 @@
+target/
+.idea/
+*.iml
+*.log
+.env
+work/
+outputs/
+__pycache__/
+
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.docx
+*.pdf

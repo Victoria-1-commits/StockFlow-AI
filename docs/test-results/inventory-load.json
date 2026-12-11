@@ -1,0 +1,65 @@
+{
+  "platform": "Windows-10-10.0.26100-SP0",
+  "logical_processors": 16,
+  "mysql": "8.0.44",
+  "buyer_accounts": 20,
+  "scenarios": [
+    {
+      "scenario": "inventory_contention",
+      "workers": 100,
+      "requests": 100,
+      "successful": 10,
+      "duration_seconds": 0.746,
+      "failed": 90,
+      "by_status": {
+        "409 OUT_OF_STOCK": 90,
+        "200 OK": 10
+      },
+      "qps": 133.96,
+      "mean_ms": 567.39,
+      "p95_ms": 691.92,
+      "initial_stock": 10,
+      "business_rejections": 90,
+      "unexpected_responses": 0,
+      "final_stock": 0
+    },
+    {
+      "scenario": "inventory_contention",
+      "workers": 100,
+      "requests": 500,
+      "successful": 10,
+      "duration_seconds": 2.797,
+      "failed": 490,
+      "by_status": {
+        "409 OUT_OF_STOCK": 490,
+        "200 OK": 10
+      },
+      "qps": 178.79,
+      "mean_ms": 519.54,
+      "p95_ms": 879.05,
+      "initial_stock": 10,
+      "business_rejections": 490,
+      "unexpected_responses": 0,
+      "final_stock": 0
+    },
+    {
+      "scenario": "inventory_contention",
+      "workers": 150,
+      "requests": 1000,
+      "successful": 10,
+      "duration_seconds": 4.465,
+      "failed": 990,
+      "by_status": {
+        "409 OUT_OF_STOCK": 990,
+        "200 OK": 10
+      },
+      "qps": 223.96,
+      "mean_ms": 632.92,
+      "p95_ms": 1262.99,
+      "initial_stock": 10,
+      "business_rejections": 990,
+      "unexpected_responses": 0,
+      "final_stock": 0
+    }
+  ]
+}

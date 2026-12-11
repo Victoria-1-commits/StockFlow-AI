@@ -1,0 +1,60 @@
+:root { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; color: #1e2c36; background: #f4f6f4; --accent:#145d4d; --border:#dce5df; }
+* { box-sizing: border-box; }
+body { margin: 0; display:grid; grid-template-columns: 220px minmax(0,1fr); min-height:100vh; }
+aside { background:#13332e; color:#e7f2ed; padding:29px 18px; display:flex; flex-direction:column; gap:32px; }
+.brand { font-size:24px; font-weight:750; letter-spacing:-.8px; padding-left:10px; white-space:nowrap; }
+.brand span { color:#9be9c5; }
+nav { display:grid; gap:5px; }
+nav button { text-align:left; background:transparent; color:inherit; border-color:transparent; }
+nav button.active, nav button:hover { background:#27524a; }
+.docs { margin-top:auto; color:#b5d6c7; font-size:13px; padding:10px; }
+main { padding:30px clamp(18px,4vw,55px); }
+header,.toolbar,.account,.actions { display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+header { border-bottom:1px solid var(--border); margin-bottom:22px; }
+h1 { font-size:30px; margin:0 0 20px; }
+h2 { font-size:17px; margin:0 0 16px; }
+label { display:grid; gap:6px; color:#3d5248; font-size:14px; }
+button,input,select,textarea { font:inherit; }
+button { cursor:pointer; border:1px solid var(--border); border-radius:7px; padding:8px 12px; color:#17382e; background:#fff; }
+button:focus-visible,input:focus-visible,textarea:focus-visible { outline:2px solid #2b846a; outline-offset:2px; }
+button:disabled { cursor:wait; opacity:.55; }
+button.primary { background:var(--accent); color:white; border-color:var(--accent); }
+input,select,textarea { background:white; border:1px solid #bacbc1; border-radius:6px; padding:8px; max-width:100%; }
+textarea { min-height:84px; resize:vertical; width:100%; }
+form { display:grid; gap:12px; }
+.panel { background:#fff; border:1px solid var(--border); border-radius:12px; padding:20px; margin:0 0 16px; min-width:0; }
+.login { max-width:400px; }
+.metrics { display:grid; grid-template-columns:repeat(auto-fit,minmax(128px,1fr)); gap:12px; }
+.metric strong { display:block; font-size:30px; color:var(--accent); margin-top:8px; }
+.columns { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:16px; }
+.table { overflow:auto; }
+table { width:100%; border-collapse:collapse; font-size:14px; }
+th,td { padding:10px; text-align:left; border-bottom:1px solid var(--border); white-space:nowrap; }
+th { color:#526b60; background:#f6f9f7; }
+pre { white-space:pre-wrap; overflow-wrap:anywhere; font-size:13px; }
+summary { cursor:pointer; color:var(--accent); margin:8px 0; }
+#notice:not(:empty) { background:#fff8e2; border:1px solid #ead8a1; border-radius:8px; padding:10px; }
+#mode:not(:empty) { background:#d7eee1; border-radius:6px; padding:5px 8px; font-size:13px; }
+.muted { color:#53665d; }
+.bar { display:flex; gap:10px; align-items:center; margin:10px 0; }
+.bar meter { flex:1; height:1.25rem; }
+@media(max-width:760px) { body { display:block; } aside { gap:10px; padding:15px; } nav { display:flex; flex-wrap:wrap; } .columns { grid-template-columns:1fr; } }
+
+.toolbar { gap:14px 20px; }
+.toolbar + .table { margin-top:20px; }
+.pagination,.agent-presets { display:flex; align-items:center; flex-wrap:wrap; gap:10px; }
+.pagination { margin-inline-start:auto; }
+.pagination span { color:#53665d; padding-inline:5px; }
+.agent-composer { display:grid; gap:14px; margin-top:24px; }
+.agent-composer textarea { min-height:122px; padding:12px 14px; }
+.agent-composer > button { justify-self:start; }
+.agent-messages:not(:empty) { margin-top:20px; padding-top:16px; border-top:1px solid var(--border); }
+.columns { gap:24px; align-items:start; }
+@media(max-width:760px) { .pagination { margin-inline-start:0; } }
+.inventory-search { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-bottom:18px; }
+
+.agent-messages:not(:empty) { display:grid; gap:16px; }
+.agent-message { display:grid; justify-items:start; gap:10px; min-width:0; padding:14px 16px; border-radius:8px; background:#f4f8f5; }
+.agent-message-user { background:#f4f6f8; }
+.agent-message-text { margin:0; min-width:0; max-width:100%; line-height:1.65; white-space:pre-wrap; overflow-wrap:anywhere; }
+.list-filters { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }

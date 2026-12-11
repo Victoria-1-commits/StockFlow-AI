@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StockFlow AI</title>
+<link rel="stylesheet" href="/ui/app.css">
+<script type="module" src="/ui/app.js"></script>
+</head>
+<body>
+<aside>
+  <div class="brand">StockFlow <span>AI</span></div>
+  <nav aria-label="功能导航"></nav>
+  <a class="docs" href="/swagger-ui/index.html">API 文档 ↗</a>
+</aside>
+<main>
+  <header><h1 id="title">运营概览</h1><div class="account"><span id="mode"></span><button id="logout" hidden>退出登录</button></div></header>
+  <section id="login" class="panel login">
+    <h2>登录运营工作台</h2>
+    <form id="login-form">
+      <label>用户名<input name="username" autocomplete="username" required></label>
+      <label>密码<input name="password" type="password" autocomplete="current-password" required></label>
+      <button class="primary">登录</button>
+    </form>
+  </section>
+  <p id="notice" role="status" aria-live="polite"></p>
+  <section id="content"></section>
+</main>
+</body>
+</html>

@@ -1,0 +1,6 @@
+-- 先通过注册接口创建自己控制的开发账号，然后由数据库管理员执行。
+INSERT INTO sys_user_role(user_id,role_code)
+SELECT id,'ADMIN' FROM sys_user WHERE username='demo_admin';
+
+INSERT INTO sys_user_role(user_id,role_code)
+SELECT id,'AUDITOR' FROM sys_user WHERE username='demo_auditor';
