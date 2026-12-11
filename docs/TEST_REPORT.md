@@ -33,3 +33,5 @@
 - Linux 容器内 `mvn verify` 共通过 13 项测试，0 失败。JAR 文件已检查 Java 17 字节码和 V3 迁移资源。
 - 使用 Chrome 验证了登录、概览、订单页、库存页、异常页、运行 Agent、打开工具证据和点击审批后显示 EXECUTED。
 - Chrome 验证使用专用 Compose 实例中的虚构数据，通过实际 HTTP 接口更新订单。
+
+本文保留对应阶段的验收记录。统一口径与最新证据请见 [正式测试报告](test-report.md)。

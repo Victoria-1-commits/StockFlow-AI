@@ -17,3 +17,15 @@ Windows 宿主机有 16 个逻辑处理器。独立 Docker Compose 环境运行 
 20 个购买账号，按线程池和起跑屏障提交请求。QPS 包含预期的库存不足响应，仅反映这次短时库存竞争。稳态订单吞吐与 500、1000 同时在线未测。
 
 在专用 Compose 项目中启用 DEMO_PAYMENT，再运行 `python scripts/verify_ai.py --url http://127.0.0.1:8080 --output ai.json`、`python scripts/verify.py --url http://127.0.0.1:8080 --compose --output regression.json` 和同一命令附加 `--inventory-load` 复现。
+
+## 历史记录与口径
+
+- [StockFlow 旧版验收](testing.md) 与 [旧原始数据](benchmark.json) 保留早期功能与商品详情测试记录。
+- [StockFlow AI 阶段验收](TEST_REPORT.md) 保留 JDK 17、迁移、浏览器与 MOCK 闭环的验收记录。
+- 本页是当前正式报告。14 项是 Maven 测试数，HTTP / Redis 和库存竞争为独立脚本结果。第三方 REAL 模型未在线验收。
+
+## 同日复验：MOCK 业务闭环与演示截图
+
+使用独立 Compose 数据库再次运行验收脚本。100 次请求成功 10 笔、库存不足 90 笔；24 次重复请求只生成一笔；验证支付与取消竞争、回滚、重复取消、会话隔离、只读角色拦截、审批过期及状态复检。通过 Chrome 验证工具轨迹和人工审批，截图已人工核对。当前没有可用的外部模型 API 许可配置，REAL 在线未运行。[复验原始记录](test-results/mock-recheck.json)
+
+演示初始化脚本显式指定 utf8mb4，使非 UTF-8 客户端连接也能正确导入中文演示商品名。使用 latin1 客户端与会话临时表验证写入的 UTF-8 字节。

@@ -1,0 +1,28 @@
+{
+  "id": "c09147e015",
+  "mode": "MOCK",
+  "deployment": "http://127.0.0.1:18084",
+  "mysql": "8.0.44",
+  "oversell": {
+    "requests": 100,
+    "success": 10,
+    "outOfStock": 90,
+    "available": 0,
+    "reserved": 10
+  },
+  "paymentCancelRace": true,
+  "repeatCreate": 24,
+  "repeatCancel": 24,
+  "rollback": true,
+  "sessionIsolation": true,
+  "viewerDenied": true,
+  "approvedClose": true,
+  "approvedRetry": true,
+  "staleProposalFails": true,
+  "rejectedProposal": true,
+  "expiredProposal": true,
+  "fulfillmentFailureDetected": true,
+  "reservationMismatchDetected": true,
+  "recipientNotExposedToAgent": true,
+  "flyway": "1,2,3"
+}
